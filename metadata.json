@@ -1,0 +1,6 @@
+{
+  "name": "Hesabfa Pro Desktop",
+  "description": "سیستم پیشرفته حسابداری و انبارداری حسابفا با رابط کاربری حرفه‌ای دسکتاپ بر پایه ری‌اکت و تلویند",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
